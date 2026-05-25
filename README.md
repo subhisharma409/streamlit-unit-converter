@@ -25,4 +25,4 @@ streamlit run app.py
 
 ## 🚀 Live Demo
 
-Coming soon
+[Click to Try ](https://app-unit-converter-eu5rsvhaewjyd8bc72rumq.streamlit.app/)
